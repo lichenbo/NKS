@@ -37,7 +37,7 @@ window.APP = window.APP || {};
      */
     const translations = {
         en: {
-            my_preface: 'Translator’s Preface (Chinese)',
+            my_preface: 'Translator’s Preface',
             preface: 'Preface',
             author: 'Stephen Wolfram',
             title: 'A New Kind of Science',
@@ -153,7 +153,7 @@ window.APP = window.APP || {};
             'model-glm': 'GLM'
         },
         ja: {
-            my_preface: '訳者序文（中国語）',
+            my_preface: '訳者序文',
             preface: '序文',
             author: 'スティーブン・ウルフラム',
             title: '新しい科学',
